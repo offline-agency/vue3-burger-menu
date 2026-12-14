@@ -1,17 +1,17 @@
 <template>
     <div>
-        <Menu v-bind="propsToPass" openMenu="openMenu" @closeMenu="closeMenu">
+        <BurgerMenu v-bind="propsToPass" openMenu="openMenu" @closeMenu="closeMenu">
             <slot></slot>
-        </Menu>
+        </BurgerMenu>
     </div>
 </template>
 
 <script>
     import Menu from '../Menu';
     export default {
-      name: 'stack',
+      name: 'BurgerStack',
       components: {
-        Menu: Menu
+        BurgerMenu: Menu
       },
       data() {
         return {

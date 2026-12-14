@@ -4,10 +4,13 @@
   "private": false,
   "author": "Offline Agency <support@offlineagency.it>",
   "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint",
-    "build-bundle": "vue-cli-service build --target lib --name vue3-burger-menu ./src/components/index.js"
+    "serve": "vite",
+    "build": "vite build",
+    "build-bundle": "vite build",
+    "build:demo": "vite build --mode demo",
+    "preview": "vite preview --mode demo",
+    "lint": "eslint .",
+    "test": "vitest run"
   },
   "main": "./dist/vue3-burger-menu.common.js",
   "files": [
@@ -18,29 +21,20 @@
     "vue": "^3.0.0-0"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "^4.5.0",
-    "@vue/cli-plugin-eslint": "^4.5.0",
-    "@vue/cli-service": "^4.5.0",
-    "@vue/compiler-sfc": "^3.0.0-0",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^6.7.2",
-    "eslint-plugin-vue": "^7.0.0-0",
-    "less": "^3.8.1",
-    "less-loader": "^4.1.0"
-  },
-  "eslintConfig": {
-    "root": true,
-    "env": {
-      "node": true
-    },
-    "extends": [
-      "plugin:vue/vue3-essential",
-      "eslint:recommended"
-    ],
-    "rules": {},
-    "parserOptions": {
-      "parser": "babel-eslint"
-    }
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.3.0",
+    "less": "^4.9.1",
+    "postcss": "^8.5.35",
+    "vite": "^8.4.3",
+    "vite-plugin-css-injected-by-js": "^5.0.3",
+    "vitest": "^5.1.2",
+    "vue-eslint-parser": "^10.4.2"
   },
   "postcss": {
     "plugins": {
@@ -67,5 +61,5 @@
     "url": "https://github.com/offline-agency/vue3-burger-menu/issues"
   },
   "homepage": "https://github.com/offline-agency/vue3-burger-menu#readme",
-  "description": "[![npm](https://img.shields.io/npm/v/vue3-burger-menu.svg?cacheSeconds=3600)](https://www.npmjs.com/package/vue3-burger-menu)"
+  "description": "An off-canvas sidebar Vue 3 component with a collection of effects and styles using CSS transitions and SVG path animations."
 }
