@@ -20,7 +20,7 @@
 <script>
     import { nextTick, onMounted, onUnmounted, ref, toRefs, watch  } from 'vue';
     export default {
-      name: 'menubar',
+      name: 'BurgerMenu',
       props: {
         isOpen: {
           type: Boolean,

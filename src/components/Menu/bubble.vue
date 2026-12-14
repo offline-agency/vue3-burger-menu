@@ -1,17 +1,17 @@
 <template>
     <div>
-        <Menu ref="sideNav" v-bind="this.$attrs" @openMenu="openMenu" @closeMenu="closeMenu">
+        <BurgerMenu ref="sideNav" v-bind="this.$attrs" @openMenu="openMenu" @closeMenu="closeMenu">
             <slot></slot>
-        </Menu>
+        </BurgerMenu>
     </div>
 </template>
 
 <script>
     import Menu from '../Menu';
     export default {
-      name: 'bubble',
+      name: 'BurgerBubble',
       components: {
-        Menu: Menu
+        BurgerMenu: Menu
       },
       data() {
         return {

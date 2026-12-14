@@ -1,17 +1,17 @@
 <template>
     <div>
-        <Menu v-bind="this.$attrs" @openMenu="openMenu" @closeMenu="closeMenu">
+        <BurgerMenu v-bind="this.$attrs" @openMenu="openMenu" @closeMenu="closeMenu">
             <slot></slot>
-        </Menu>
+        </BurgerMenu>
     </div>
 </template>
 
 <script>
     import Menu from '../Menu';
     export default {
-      name: 'slide',
+      name: 'BurgerSlide',
       components: {
-        Menu: Menu
+        BurgerMenu: Menu
       },
       methods: {
         openMenu() {

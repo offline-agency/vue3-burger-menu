@@ -96,7 +96,7 @@
         reveal,
         stack,
         falldown,
-        Menu
+        BurgerMenu: Menu
       },
       methods: {
         changeMenu(menu) {

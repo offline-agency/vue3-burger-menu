@@ -1,17 +1,17 @@
 <template>
     <div>
-        <Menu v-bind="this.$attrs" @openMenu="push" @closeMenu="pull">
+        <BurgerMenu v-bind="this.$attrs" @openMenu="push" @closeMenu="pull">
             <slot></slot>
-        </Menu>
+        </BurgerMenu>
     </div>
 </template>
 
 <script>
     import Menu from '../Menu';
     export default {
-      name: 'scalerotate',
+      name: 'BurgerScaleRotate',
       components: {
-        Menu: Menu
+        BurgerMenu: Menu
       },
       data() {
         return {
