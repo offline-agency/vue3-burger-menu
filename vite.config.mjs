@@ -17,6 +17,7 @@ export default defineConfig(({ mode }) => {
   return {
     resolve,
     plugins: [vue(), cssInjectedByJsPlugin()],
+    test: { environment: 'jsdom', include: ['tests/**/*.spec.js'] },
     publicDir: false,
     build: {
       cssCodeSplit: false,
