@@ -10,19 +10,24 @@ An off-canvas sidebar Vue component with a collection of effects and styles usin
 
 Live demo - https://vue3-burger-menu.netlify.app/
 
-To build the examples locally, run:
+To run the examples locally you need Node.js 26 (see `.nvmrc`; Node 22.12 or newer also works), then run:
 
 ```
 npm i
 npm run serve
 ```
 
-```
-yarn
-yarn serve
-```
+Then open [`localhost:5173`](http://localhost:5173) in a browser.
 
-Then open [`localhost:8083`](http://localhost:8083) in a browser
+### Development scripts
+
+| Script | What it does |
+| --- | --- |
+| `npm run serve` | Starts the Vite dev server with the demo playground |
+| `npm run build` | Builds the library bundles in `dist/` (`vue3-burger-menu.common.js` and `vue3-burger-menu.umd.js`) |
+| `npm run build:demo` | Builds the demo playground in `dist-demo/` |
+| `npm run lint` | Runs ESLint |
+| `npm test` | Runs the Vitest smoke tests |
 
 ## Installation
 
